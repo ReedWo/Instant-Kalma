@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#dcefe5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Instant Kalma">
+  <title>Instant Kalma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Instant Kalma</h1>
+      <p>Tap an image to play its sound</p>
+    </header>
+
+    <section class="sound-grid">
+      <button class="sound-card" data-type="sound" data-sound="sounds/birds.mp3" data-name="Birds">
+        <img src="images/birds.jpeg" alt="Birds">
+        <span>Birds</span>
+      </button>
+
+      <button class="sound-card" data-type="sound" data-sound="sounds/ocean.mp3" data-name="Ocean">
+        <img src="images/ocean.jpeg" alt="Ocean">
+        <span>Ocean</span>
+      </button>
+
+      <button class="sound-card" data-type="sound" data-sound="sounds/rain.mp3" data-name="Rain">
+        <img src="images/rain.jpeg" alt="Rain">
+        <span>Rain</span>
+      </button>
+
+      <button class="sound-card" data-type="sound" data-sound="sounds/fireplace.mp3" data-name="Fireplace">
+        <img src="images/fireplace.jpeg" alt="Fireplace">
+        <span>Fireplace</span>
+      </button>
+
+      <button class="sound-card" data-type="sound" data-sound="sounds/white_noise.mp3" data-name="White Noise">
+        <img src="images/white_noise.jpeg" alt="White noise">
+        <span>White Noise</span>
+      </button>
+
+      <button class="sound-card" data-type="sound" data-sound="sounds/rainforest.mp3" data-name="Rainforest">
+        <img src="images/rainforest.jpeg" alt="Rainforest">
+        <span>Rainforest</span>
+      </button>
+
+      <button class="sound-card" data-type="sound" data-sound="sounds/waterfall.mp3" data-name="Waterfall">
+        <img src="images/waterfall.jpeg" alt="Waterfall">
+        <span>Waterfall</span>
+      </button>
+
+      <button class="sound-card" data-type="spotify">
+        <img src="images/spotify.jpeg" alt="Spotify playlist">
+        <span>Spotify Playlist</span>
+      </button>
+
+      <button class="sound-card" data-type="sound" data-sound="sounds/night_time.mp3" data-name="Night Time">
+        <img src="images/night_time.jpeg" alt="Nighttime">
+        <span>Night Time</span>
+      </button>
+    </section>
+
+    <section class="controls">
+      <button id="pauseButton">Pause</button>
+      <button id="resumeButton">Resume</button>
+      <button id="stopButton">Stop</button>
+    </section>
+
+    <p id="status" role="status" aria-live="polite">Choose a sound</p>
+    <audio id="audioPlayer" preload="auto" loop></audio>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
